@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+my_creator_moments_library/
+*_moments_library/
+00_inbox_screenshots/
+*.jpg
+*.jpeg
+*.png
+*.webp

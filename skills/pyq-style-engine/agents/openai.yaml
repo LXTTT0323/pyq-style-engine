@@ -1,0 +1,3 @@
+display_name: PYQ Style Engine
+short_description: WeChat Moments style engine
+default_prompt: Use this skill to ingest new WeChat Moments screenshots, update the creator's style profile, and generate ready-to-edit post drafts with privacy checks.
